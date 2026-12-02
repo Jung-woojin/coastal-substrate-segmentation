@@ -1,0 +1,63 @@
+config_set,n_configs,component,sum_sq,share_pct,kind,which,range_pp,max_config,min_config
+ResNet-50–UNet++ (3 configurations),3,config,122.58562748550729,2.6185932687429996,,,,,
+ResNet-50–UNet++ (3 configurations),3,fold,4184.168376156339,89.3794433314433,,,,,
+ResNet-50–UNet++ (3 configurations),3,config_x_fold,10.754889337292477,0.22973884787626903,,,,,
+ResNet-50–UNet++ (3 configurations),3,seed_residual,363.84536500197686,7.772224551937436,,,,,
+"ResNet-50–UNet++ (3 configurations, 5 classes)",3,config,83.0593467243774,2.6522199980672423,,,,,
+"ResNet-50–UNet++ (3 configurations, 5 classes)",3,fold,2802.987013424004,89.50393308528206,,,,,
+"ResNet-50–UNet++ (3 configurations, 5 classes)",3,config_x_fold,6.640990156142431,0.21205761414830918,,,,,
+"ResNet-50–UNet++ (3 configurations, 5 classes)",3,seed_residual,239.0040925209354,7.631789302502363,,,,,
+all models (10 configurations),10,config,1010.0611531077017,7.573039186565539,,,,,
+all models (10 configurations),10,fold,10658.62297741002,79.91414107393857,,,,,
+all models (10 configurations),10,config_x_fold,485.6155289897738,3.640953242612404,,,,,
+all models (10 configurations),10,seed_residual,1183.2934550182508,8.871866496883506,,,,,
+"all models (10 configurations, 5 classes)",10,config,690.2036565437138,7.672019936988136,,,,,
+"all models (10 configurations, 5 classes)",10,fold,7223.838562089115,80.2972179942679,,,,,
+"all models (10 configurations, 5 classes)",10,config_x_fold,307.7206127399028,3.420495753072291,,,,,
+"all models (10 configurations, 5 classes)",10,seed_residual,774.6118158844132,8.610266315671733,,,,,
+ResNet-50–UNet++ (3 configurations),,,,,range between configurations within a fold (max−min of config means),L_F1_west_taean,1.7934597377795338,r50_upp_ssl4eo_W0,r50_upp_random_W0
+ResNet-50–UNet++ (3 configurations),,,,,range between configurations within a fold (max−min of config means),L_F2_south_west,2.0280513849159156,r50_upp_imagenet_W0,r50_upp_random_W0
+ResNet-50–UNet++ (3 configurations),,,,,range between configurations within a fold (max−min of config means),L_F3_south_east,3.3251124121036177,r50_upp_imagenet_W0,r50_upp_random_W0
+ResNet-50–UNet++ (3 configurations),,,,,range between configurations within a fold (max−min of config means),L_F4_east,2.462058410882168,r50_upp_imagenet_W0,r50_upp_random_W0
+ResNet-50–UNet++ (3 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_imagenet_W0,16.35310790935782,L_F3_south_east,L_F1_west_taean
+ResNet-50–UNet++ (3 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_ssl4eo_W0,15.05914311617906,L_F3_south_east,L_F1_west_taean
+ResNet-50–UNet++ (3 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_random_W0,14.594217383953303,L_F3_south_east,L_F1_west_taean
+ResNet-50–UNet++ (3 configurations),,,,,summary,mean range between regions / largest difference between configurations (pooled),15.33548946983006,pooled max−min between configurations = 2.7820,
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F1_west_taean,1.5473592469083108,r50_upp_ssl4eo_W0,r50_upp_random_W0
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F2_south_west,1.6283330245471568,r50_upp_imagenet_W0,r50_upp_random_W0
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F3_south_east,2.704870583136973,r50_upp_imagenet_W0,r50_upp_random_W0
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F4_east,1.9928229713579242,r50_upp_imagenet_W0,r50_upp_random_W0
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_imagenet_W0,13.292227659356495,L_F3_south_east,L_F1_west_taean
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_ssl4eo_W0,12.261014904628986,L_F3_south_east,L_F1_west_taean
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_random_W0,11.979014873386301,L_F3_south_east,L_F1_west_taean
+"ResNet-50–UNet++ (3 configurations, 5 classes)",,,,,summary,mean range between regions / largest difference between configurations (pooled),12.510752479123928,pooled max−min between configurations = 2.2574,
+all models (10 configurations),,,,,range between configurations within a fold (max−min of config means),L_F1_west_taean,1.7934597377795338,r50_upp_ssl4eo_W0,r50_upp_random_W0
+all models (10 configurations),,,,,range between configurations within a fold (max−min of config means),L_F2_south_west,3.9824560756583676,r50_upp_imagenet_W0,r50_dlv3p_random_W0
+all models (10 configurations),,,,,range between configurations within a fold (max−min of config means),L_F3_south_east,6.164607164213358,r50_upp_imagenet_W0,segf_b2_random_W0
+all models (10 configurations),,,,,range between configurations within a fold (max−min of config means),L_F4_east,7.447048690942497,segf_b2_imagenet_W0,r50_dlv3p_imagenet_W0
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_imagenet_W0,16.35310790935782,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_ssl4eo_W0,15.05914311617906,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_upp_random_W0,14.594217383953303,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_imagenet_W0,13.521735995535337,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_ssl4eo_W0,13.050290189709447,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_random_W0,12.522088440430212,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),cnxt_dlv3p_imagenet_W0,14.236317298417422,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),cnxt_dlv3p_random_W0,11.820444263848689,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),segf_b2_imagenet_W0,17.23429064308346,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,range between regions within a configuration (max−min of fold means),segf_b2_random_W0,10.650233636161264,L_F3_south_east,L_F1_west_taean
+all models (10 configurations),,,,,summary,mean range between regions / largest difference between configurations (pooled),13.904186887667601,pooled max−min between configurations = 4.9648,
+"all models (10 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F1_west_taean,1.5473592469083108,r50_upp_ssl4eo_W0,r50_upp_random_W0
+"all models (10 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F2_south_west,3.3922492466717564,r50_upp_imagenet_W0,segf_b2_random_W0
+"all models (10 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F3_south_east,5.0664263963204945,r50_upp_imagenet_W0,segf_b2_random_W0
+"all models (10 configurations, 5 classes)",,,,,range between configurations within a fold (max−min of config means),L_F4_east,5.9890253602469485,segf_b2_imagenet_W0,r50_dlv3p_imagenet_W0
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_imagenet_W0,13.292227659356495,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_ssl4eo_W0,12.261014904628986,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_upp_random_W0,11.979014873386301,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_imagenet_W0,11.136690917191451,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_ssl4eo_W0,10.57827819598343,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),r50_dlv3p_random_W0,10.227440118361677,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),cnxt_dlv3p_imagenet_W0,11.675945186914497,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),cnxt_dlv3p_random_W0,9.809661498738706,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),segf_b2_imagenet_W0,14.086530534723607,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,range between regions within a configuration (max−min of fold means),segf_b2_random_W0,8.799806234090433,L_F3_south_east,L_F1_west_taean
+"all models (10 configurations, 5 classes)",,,,,summary,mean range between regions / largest difference between configurations (pooled),11.384661012337556,pooled max−min between configurations = 3.9698,

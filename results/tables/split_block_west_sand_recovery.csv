@@ -1,0 +1,4 @@
+config,n_splits_with_west_test,west_test_tiles_by_split,west_train_tiles_by_split,block_sand_iou,loro_sand_iou,sand_iou_recovery_pp,block_sand_recall,loro_sand_recall,sand_recall_recovery_pp
+r50_upp_imagenet_W0,10,6|6|6|6|6|6|6|6|6|6,6|6|6|5|12|5|6|12|6|5,45.54 ± 18.67,2.90 ± 3.66,42.64 ± 17.81,57.60 ± 26.64,2.93 ± 3.69,54.67 ± 26.05
+r50_upp_ssl4eo_W0,10,6|6|6|6|6|6|6|6|6|6,6|6|6|5|12|5|6|12|6|5,39.82 ± 24.64,4.11 ± 5.22,35.71 ± 25.16,51.83 ± 35.32,4.24 ± 5.39,47.59 ± 35.98
+r50_upp_random_W0,10,6|6|6|6|6|6|6|6|6|6,6|6|6|5|12|5|6|12|6|5,30.73 ± 21.36,3.83 ± 4.20,26.90 ± 23.18,37.89 ± 30.20,3.90 ± 4.27,33.99 ± 31.46

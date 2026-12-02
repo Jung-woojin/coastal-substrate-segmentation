@@ -1,0 +1,105 @@
+config,raw_code,name,commission_pct_of_gt_sub,share_of_commission_pct
+r50_upp_imagenet_W0,5,river,1.86 ± 0.25,13.03 ± 1.29
+r50_upp_imagenet_W0,6,road,2.55 ± 0.32,17.88 ± 1.63
+r50_upp_imagenet_W0,7,ttp,0.31 ± 0.05,2.18 ± 0.30
+r50_upp_imagenet_W0,8,soil,1.02 ± 0.23,7.12 ± 1.15
+r50_upp_imagenet_W0,9,building,0.11 ± 0.02,0.76 ± 0.10
+r50_upp_imagenet_W0,10,farmland,0.58 ± 0.15,4.04 ± 0.77
+r50_upp_imagenet_W0,11,forest,4.79 ± 0.57,33.58 ± 1.88
+r50_upp_imagenet_W0,254,W (NDWI water),3.05 ± 0.49,21.42 ± 3.01
+r50_upp_ssl4eo_W0,5,river,2.07 ± 0.18,14.61 ± 0.57
+r50_upp_ssl4eo_W0,6,road,2.67 ± 0.33,18.76 ± 1.26
+r50_upp_ssl4eo_W0,7,ttp,0.31 ± 0.07,2.20 ± 0.39
+r50_upp_ssl4eo_W0,8,soil,0.94 ± 0.15,6.63 ± 0.82
+r50_upp_ssl4eo_W0,9,building,0.14 ± 0.02,0.97 ± 0.13
+r50_upp_ssl4eo_W0,10,farmland,0.56 ± 0.11,3.95 ± 0.72
+r50_upp_ssl4eo_W0,11,forest,4.79 ± 0.76,33.64 ± 3.05
+r50_upp_ssl4eo_W0,254,W (NDWI water),2.73 ± 0.32,19.25 ± 1.97
+r50_upp_random_W0,5,river,2.14 ± 0.20,13.92 ± 1.21
+r50_upp_random_W0,6,road,2.91 ± 0.48,18.80 ± 1.58
+r50_upp_random_W0,7,ttp,0.36 ± 0.07,2.36 ± 0.52
+r50_upp_random_W0,8,soil,1.11 ± 0.20,7.22 ± 1.28
+r50_upp_random_W0,9,building,0.15 ± 0.05,0.96 ± 0.23
+r50_upp_random_W0,10,farmland,0.69 ± 0.19,4.38 ± 0.89
+r50_upp_random_W0,11,forest,4.84 ± 1.01,31.06 ± 3.17
+r50_upp_random_W0,254,W (NDWI water),3.27 ± 0.40,21.30 ± 2.67
+r50_dlv3p_imagenet_W0,5,river,1.44 ± 0.09,7.44 ± 0.73
+r50_dlv3p_imagenet_W0,6,road,2.36 ± 0.41,12.00 ± 1.02
+r50_dlv3p_imagenet_W0,7,ttp,0.11 ± 0.02,0.56 ± 0.09
+r50_dlv3p_imagenet_W0,8,soil,0.87 ± 0.19,4.44 ± 0.85
+r50_dlv3p_imagenet_W0,9,building,0.17 ± 0.06,0.83 ± 0.22
+r50_dlv3p_imagenet_W0,10,farmland,0.80 ± 0.14,4.10 ± 0.47
+r50_dlv3p_imagenet_W0,11,forest,6.91 ± 0.81,35.40 ± 2.33
+r50_dlv3p_imagenet_W0,254,W (NDWI water),6.92 ± 1.22,35.22 ± 3.08
+r50_dlv3p_ssl4eo_W0,5,river,1.80 ± 0.16,10.33 ± 1.35
+r50_dlv3p_ssl4eo_W0,6,road,2.35 ± 0.42,13.30 ± 1.04
+r50_dlv3p_ssl4eo_W0,7,ttp,0.17 ± 0.06,0.95 ± 0.29
+r50_dlv3p_ssl4eo_W0,8,soil,0.81 ± 0.14,4.59 ± 0.62
+r50_dlv3p_ssl4eo_W0,9,building,0.15 ± 0.04,0.81 ± 0.11
+r50_dlv3p_ssl4eo_W0,10,farmland,0.74 ± 0.12,4.21 ± 0.52
+r50_dlv3p_ssl4eo_W0,11,forest,6.49 ± 1.16,36.65 ± 2.36
+r50_dlv3p_ssl4eo_W0,254,W (NDWI water),5.18 ± 0.97,29.18 ± 2.03
+r50_dlv3p_random_W0,5,river,2.13 ± 0.20,11.61 ± 0.83
+r50_dlv3p_random_W0,6,road,2.23 ± 0.33,12.12 ± 1.00
+r50_dlv3p_random_W0,7,ttp,0.16 ± 0.08,0.87 ± 0.36
+r50_dlv3p_random_W0,8,soil,1.07 ± 0.15,5.80 ± 0.65
+r50_dlv3p_random_W0,9,building,0.11 ± 0.02,0.61 ± 0.08
+r50_dlv3p_random_W0,10,farmland,0.79 ± 0.14,4.28 ± 0.44
+r50_dlv3p_random_W0,11,forest,6.38 ± 0.72,34.68 ± 1.77
+r50_dlv3p_random_W0,254,W (NDWI water),5.52 ± 0.71,30.02 ± 2.51
+cnxt_dlv3p_imagenet_W0,5,river,1.61 ± 0.21,9.91 ± 0.55
+cnxt_dlv3p_imagenet_W0,6,road,1.84 ± 0.25,11.37 ± 0.98
+cnxt_dlv3p_imagenet_W0,7,ttp,0.15 ± 0.03,0.91 ± 0.20
+cnxt_dlv3p_imagenet_W0,8,soil,0.82 ± 0.15,5.03 ± 0.73
+cnxt_dlv3p_imagenet_W0,9,building,0.09 ± 0.02,0.56 ± 0.08
+cnxt_dlv3p_imagenet_W0,10,farmland,0.56 ± 0.12,3.47 ± 0.57
+cnxt_dlv3p_imagenet_W0,11,forest,5.33 ± 0.69,32.89 ± 2.66
+cnxt_dlv3p_imagenet_W0,254,W (NDWI water),5.80 ± 0.68,35.86 ± 3.02
+cnxt_dlv3p_random_W0,5,river,2.54 ± 0.12,12.83 ± 0.67
+cnxt_dlv3p_random_W0,6,road,2.58 ± 0.32,13.02 ± 1.23
+cnxt_dlv3p_random_W0,7,ttp,0.21 ± 0.05,1.05 ± 0.26
+cnxt_dlv3p_random_W0,8,soil,1.16 ± 0.18,5.86 ± 0.78
+cnxt_dlv3p_random_W0,9,building,0.14 ± 0.03,0.68 ± 0.12
+cnxt_dlv3p_random_W0,10,farmland,1.01 ± 0.15,5.10 ± 0.63
+cnxt_dlv3p_random_W0,11,forest,7.01 ± 0.48,35.41 ± 2.49
+cnxt_dlv3p_random_W0,254,W (NDWI water),5.17 ± 0.63,26.06 ± 2.73
+segf_b2_imagenet_W0,5,river,1.79 ± 0.14,11.15 ± 1.19
+segf_b2_imagenet_W0,6,road,2.06 ± 0.43,12.64 ± 1.49
+segf_b2_imagenet_W0,7,ttp,0.21 ± 0.03,1.31 ± 0.17
+segf_b2_imagenet_W0,8,soil,0.82 ± 0.14,5.07 ± 0.61
+segf_b2_imagenet_W0,9,building,0.10 ± 0.03,0.64 ± 0.15
+segf_b2_imagenet_W0,10,farmland,0.46 ± 0.11,2.84 ± 0.47
+segf_b2_imagenet_W0,11,forest,5.11 ± 0.69,31.47 ± 2.31
+segf_b2_imagenet_W0,254,W (NDWI water),5.70 ± 1.31,34.88 ± 3.93
+segf_b2_random_W0,5,river,2.21 ± 0.11,10.86 ± 1.38
+segf_b2_random_W0,6,road,2.85 ± 0.31,13.89 ± 0.75
+segf_b2_random_W0,7,ttp,0.20 ± 0.07,1.01 ± 0.37
+segf_b2_random_W0,8,soil,1.11 ± 0.15,5.41 ± 0.56
+segf_b2_random_W0,9,building,0.16 ± 0.03,0.76 ± 0.06
+segf_b2_random_W0,10,farmland,0.89 ± 0.22,4.29 ± 0.73
+segf_b2_random_W0,11,forest,7.34 ± 1.03,35.69 ± 2.76
+segf_b2_random_W0,254,W (NDWI water),5.80 ± 1.06,28.09 ± 2.93
+rf_pixel,5,river,7.69 ± 0.01,4.21 ± 0.01
+rf_pixel,6,road,65.58 ± 0.18,35.91 ± 0.11
+rf_pixel,7,ttp,1.15 ± 0.00,0.63 ± 0.00
+rf_pixel,8,soil,11.77 ± 0.04,6.45 ± 0.02
+rf_pixel,9,building,10.32 ± 0.08,5.65 ± 0.04
+rf_pixel,10,farmland,19.10 ± 0.15,10.46 ± 0.06
+rf_pixel,11,forest,66.99 ± 0.37,36.68 ± 0.12
+rf_pixel,254,W (NDWI water),0.01 ± 0.01,0.01 ± 0.00
+rf_tuned,5,river,2.73 ± 0.02,22.81 ± 0.28
+rf_tuned,6,road,2.71 ± 0.07,22.59 ± 0.35
+rf_tuned,7,ttp,0.19 ± 0.00,1.58 ± 0.03
+rf_tuned,8,soil,1.39 ± 0.04,11.59 ± 0.26
+rf_tuned,9,building,0.25 ± 0.01,2.08 ± 0.05
+rf_tuned,10,farmland,1.02 ± 0.02,8.49 ± 0.17
+rf_tuned,11,forest,3.70 ± 0.07,30.86 ± 0.45
+rf_tuned,254,W (NDWI water),0.00 ± 0.00,0.00 ± 0.00
+rf_context,5,river,3.67 ± 0.01,20.47 ± 0.13
+rf_context,6,road,4.90 ± 0.09,27.32 ± 0.32
+rf_context,7,ttp,0.82 ± 0.00,4.57 ± 0.05
+rf_context,8,soil,1.63 ± 0.02,9.10 ± 0.08
+rf_context,9,building,0.35 ± 0.00,1.93 ± 0.03
+rf_context,10,farmland,0.78 ± 0.01,4.33 ± 0.04
+rf_context,11,forest,5.69 ± 0.05,31.72 ± 0.20
+rf_context,254,W (NDWI water),0.10 ± 0.02,0.55 ± 0.12

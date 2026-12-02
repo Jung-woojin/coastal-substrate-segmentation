@@ -1,0 +1,37 @@
+split,config,role,level,metric,point_pp,seed_sd,n_positive,ci95_lo,ci95_hi,p_boot,p_holm,significant_holm_05
+random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,27.62628096014104,4.525784541089048,10,24.00635796399031,30.6005085666605,0.0,0.0,True
+random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,22.200848669013933,3.6413255434995992,10,19.285568783202642,24.591483765192038,,,
+random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,31.531038748424134,3.4474349665755097,10,28.579395269626836,33.89890309950384,0.0,0.0,True
+random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,25.328809137754234,2.764901878586063,10,22.9532238757247,27.230016073638122,,,
+random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,30.643016441160647,4.521964234836985,10,27.181282666311603,33.628588061461016,0.0,0.0,True
+random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,24.634861239731798,3.627959021734405,10,21.85847136763721,27.030045066499895,,,
+random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,27.62628096014104,4.525784541089048,10,24.12607594333713,30.652137434926143,0.0,0.0,True
+random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,22.200848669013933,3.6413255434995992,10,19.39420192403327,24.631713456418332,,,
+random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,31.531038748424134,3.4474349665755097,10,28.466953773812786,33.9092325531458,0.0,0.0,True
+random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,25.328809137754234,2.764901878586063,10,22.87378512415075,27.233366779360043,,,
+random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,30.643016441160647,4.521964234836985,10,27.056334995624766,33.6681136448389,0.0,0.0,True
+random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,24.634861239731798,3.627959021734405,10,21.76405926695482,27.064199417953894,,,
+size-matched random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,25.95280437140683,2.467770767253979,10,23.09603896523089,28.120943165581387,0.0,0.0,True
+size-matched random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,20.850729419611863,1.9817534237761107,10,18.55638066819679,22.5854795539831,,,
+size-matched random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,28.09856670217572,4.118669453099494,10,24.573760694801173,30.809197910761714,0.0,0.0,True
+size-matched random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,22.562193833603523,3.2903571144663846,10,19.750568752352354,24.724818283226508,,,
+size-matched random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,29.434096783052915,4.115412404257323,10,26.119312164053337,32.21384710020595,0.0,0.0,True
+size-matched random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,23.65027148218026,3.3089686168595565,10,20.989718481724662,25.883210245370506,,,
+size-matched random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,25.95280437140683,2.467770767253979,10,23.101334916503863,28.251385613290694,0.0,0.0,True
+size-matched random,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,20.850729419611863,1.9817534237761107,10,18.568270503357517,22.693909929060894,,,
+size-matched random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,28.09856670217572,4.118669453099494,10,24.444608633768205,30.792765734142304,0.0,0.0,True
+size-matched random,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,22.562193833603523,3.2903571144663846,10,19.64520183022309,24.715785808422773,,,
+size-matched random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,29.434096783052915,4.115412404257323,10,26.098873561841714,32.30631007822115,0.0,0.0,True
+size-matched random,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,23.65027148218026,3.3089686168595565,10,20.97112634573271,25.952714487613594,,,
+block,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,14.517799943728358,5.4357280822753244,10,11.026740071676915,18.35759017400621,0.0,0.0,True
+block,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,11.623506370010736,4.355287225752505,10,8.822224460884103,14.7043631168925,,,
+block,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,14.725295260886346,3.100909064404042,10,12.183904463509963,17.12928076830288,0.0,0.0,True
+block,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,11.817997983199096,2.494429422704958,10,9.77492968018376,13.743849397517678,,,
+block,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,sub_miou,14.549848942293295,7.658399348152136,10,9.993548802273697,19.250279347384165,0.0,0.0,True
+block,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",tile,miou5,11.643243230084023,6.226302345269688,9,7.910534455163046,15.437343488236117,,,
+block,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,14.517799943728358,5.4357280822753244,10,11.115652937672056,18.40864852078189,0.0,0.0,True
+block,r50_upp_imagenet_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,11.623506370010736,4.355287225752505,10,8.90317369272987,14.74038454416244,,,
+block,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,14.725295260886346,3.100909064404042,10,11.849884272737158,17.252015016746395,0.0,0.0,True
+block,r50_upp_ssl4eo_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,11.817997983199096,2.494429422704958,10,9.51644522857673,13.844965379035619,,,
+block,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,sub_miou,14.549848942293295,7.658399348152136,10,9.747624621403045,19.101514417250815,0.0,0.0,True
+block,r50_upp_random_W0,"ResNet-50–UNet++, three initialisations (Holm family)",4x4 block,miou5,11.643243230084023,6.226302345269688,9,7.705205468064983,15.321864062353423,,,
