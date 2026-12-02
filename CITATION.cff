@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this dataset, code or results, please cite this repository. The accompanying article is under review."
+type: dataset
+title: "A Multi-Region Sentinel-2 Dataset and Benchmark for Coastal Substrate Segmentation in South Korea"
+authors:
+  - family-names: Jung
+    given-names: Woojin
+    affiliation: "Underwater Survey Technology 21, Incheon, Republic of Korea"
+  - family-names: Chun
+    given-names: Minki
+    affiliation: "Underwater Survey Technology 21, Incheon, Republic of Korea"
+  - family-names: Lee
+    given-names: Joonho
+    affiliation: "Underwater Survey Technology 21, Incheon, Republic of Korea"
+  - family-names: Kim
+    given-names: Yunjee
+    affiliation: "Korea Research Institute of Ships & Ocean Engineering, Maritime Digital Transformation Research Center, Daejeon, Republic of Korea"
+  - family-names: Han
+    given-names: Jin Hyun
+    affiliation: "Underwater Survey Technology 21, Incheon, Republic of Korea"
+repository-code: "https://github.com/Jung-woojin/coastal-substrate-segmentation"
+license:
+  - CC-BY-4.0
+  - MIT
+version: "1.0.0"
+keywords:
+  - coastal substrate
+  - Sentinel-2
+  - semantic segmentation
+  - benchmark dataset
+  - leave-one-region-out
+  - South Korea
+abstract: >-
+  Pixel-level dataset and benchmark for sand, gravel, mud and rock in four coastal regions of South Korea:
+  labels transcribed from KHOA 1:10,000 coastal substrate survey maps, paired with Sentinel-2 Level-2A imagery
+  in 752 nine-band tiles at 10 m. The classification target is the mapped substrate outside the acquisition-time
+  NDWI water mask. The release contains the image tiles, the labels with their raw legend codes, the water masks,
+  the four leave-one-region-out folds and the other split definitions, tile-level metadata with scene identifiers,
+  the per-run results and score tables of the article and the code.

@@ -1,0 +1,25 @@
+# Release assets (unpacked here), not in git
+dataset/images/
+dataset/labels_raw/
+dataset/labels_target5/
+dataset/water_mask/
+source_maps/
+*.tar
+*.tar.gz
+*.pth
+
+# Work folders of the code
+build_work/
+cache/
+runs/
+plots/
+figures_out/
+arrays/
+
+# Python / editor noise
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
