@@ -1,0 +1,13 @@
+{
+ "label_sheets_used": 709,
+ "sheet_set_years": "2015–2020",
+ "n_tiles": 752,
+ "tile_px": 256,
+ "tile_km": 2.56,
+ "n_regions": 4,
+ "n_random": 10,
+ "n_random_sizematched": 10,
+ "n_block": 10,
+ "n_acq_dates_excluded_visual": 8,
+ "label_georef_extra_line": "3 sheets with a misplaced position excluded"
+}

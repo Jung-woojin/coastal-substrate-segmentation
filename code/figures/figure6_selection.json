@@ -1,0 +1,157 @@
+{
+ "figure": "Figure 6: leave-one-region-out and random-split predictions on the same tiles",
+ "config": "r50_upp_imagenet_W0",
+ "configuration_name": "ResNet-50–UNet++, ImageNet-1k",
+ "prediction": "test predictions of the best checkpoint of each run (test_pred5.npz written by code/training/train.py), model output as is; inputs/figure6/predictions/<run_id>.npz holds the rows of the plotted tiles",
+ "tile_iou": "IoU of the row class over the scored pixels of the whole 256 x 256 tile (the rock row shows a 128 x 128 window; its IoU is that of the whole tile)",
+ "columns": [
+  "(a) Sentinel-2 true colour (B04, B03, B02)",
+  "(b) final five-class target",
+  "(c) leave-one-region-out prediction (test region excluded from training)",
+  "(d) random-split prediction (other tiles of the test region in training)"
+ ],
+ "rule_tiles": "Candidates for the row of substrate class c: tiles covered by one Sentinel-2 scene (tile_scenes.csv n_scenes = 1), without suspected residual cloud (tiles.csv ocm_bad_pct > 0.5 excluded), with at least 200 target pixels of c, c the dominant substrate class of the tile and ignore + nodata at most 10 % of the tile. The candidates are ranked by how close their seed-9101 leave-one-region-out tile IoU of c is to the pooled IoU of c of the configuration (mean of 10 seeds); rows in the order sand, gravel, mud, rock; the sand row excludes West (Taean) tiles; the fifth row applies the same rule (sand) to the West (Taean) tiles with the West (Taean) sand IoU of the configuration (mean of 10 seeds) as target. Each row shows the first tile of its ranking that lies in the test set of at least one random split.",
+ "rule_split": "For each tile, k is the lowest-numbered random split (random_s9101 ... random_s9110) whose test set contains the tile. Column (d) shows the prediction of the random-split run random_s<k> and column (c) the leave-one-region-out prediction of seed k (the model trained without the tile's region), following the pairing of random split s with leave-one-region-out seed s used for the split comparison.",
+ "rule_gravel": "The first-ranked gravel tile, tile_r00121_c00085, is in no random split's test set; the gravel row therefore shows the next tile of the gravel ranking, tile_r00121_c00081 (in the test sets of random_s9102, random_s9104 and random_s9109).",
+ "targets": {
+  "sand": 9.03,
+  "gravel": 8.12,
+  "mud": 9.9,
+  "rock": 33.63,
+  "sand_taean": 7.222160787161772
+ },
+ "rock_window_rule": "128 x 128 window with the most target rock pixels (32-pixel stride, ties top-left first)",
+ "rows": [
+  {
+   "row": "sand",
+   "row_label": "Sand",
+   "iou_class": "sand",
+   "tile": "tile_r00052_c00111",
+   "region": "East",
+   "random_splits_with_tile_in_test": [
+    "random_s9102",
+    "random_s9107"
+   ],
+   "split_k": "random_s9102",
+   "seed": 9102,
+   "loro_run": "L_F4_east__r50_upp_imagenet_W0__seed9102",
+   "random_run": "random_s9102__r50_upp_imagenet_W0__seed9102",
+   "loro_prediction": "inputs/figure6/predictions/L_F4_east__r50_upp_imagenet_W0__seed9102.npz",
+   "random_prediction": "inputs/figure6/predictions/random_s9102__r50_upp_imagenet_W0__seed9102.npz",
+   "loro_tile_iou": 7.72640911969601,
+   "random_tile_iou": 26.762909494725154,
+   "loro_tile_iou_printed": "7.73",
+   "random_tile_iou_printed": "26.76",
+   "random_minus_loro_pp": 19.036500375029142,
+   "n_train_tiles_random_split": 482,
+   "n_train_tiles_same_region_in_random_split": 102,
+   "zoom": null
+  },
+  {
+   "row": "gravel",
+   "row_label": "Gravel",
+   "iou_class": "gravel",
+   "tile": "tile_r00121_c00081",
+   "region": "South-East",
+   "random_splits_with_tile_in_test": [
+    "random_s9102",
+    "random_s9104",
+    "random_s9109"
+   ],
+   "split_k": "random_s9102",
+   "seed": 9102,
+   "loro_run": "L_F3_south_east__r50_upp_imagenet_W0__seed9102",
+   "random_run": "random_s9102__r50_upp_imagenet_W0__seed9102",
+   "loro_prediction": "inputs/figure6/predictions/L_F3_south_east__r50_upp_imagenet_W0__seed9102.npz",
+   "random_prediction": "inputs/figure6/predictions/random_s9102__r50_upp_imagenet_W0__seed9102.npz",
+   "loro_tile_iou": 0.0,
+   "random_tile_iou": 31.274638633377137,
+   "loro_tile_iou_printed": "0.00",
+   "random_tile_iou_printed": "31.27",
+   "random_minus_loro_pp": 31.274638633377137,
+   "n_train_tiles_random_split": 482,
+   "n_train_tiles_same_region_in_random_split": 202,
+   "zoom": null
+  },
+  {
+   "row": "mud",
+   "row_label": "Mud",
+   "iou_class": "mud",
+   "tile": "tile_r00127_c00053",
+   "region": "South-West",
+   "random_splits_with_tile_in_test": [
+    "random_s9104",
+    "random_s9110"
+   ],
+   "split_k": "random_s9104",
+   "seed": 9104,
+   "loro_run": "L_F2_south_west__r50_upp_imagenet_W0__seed9104",
+   "random_run": "random_s9104__r50_upp_imagenet_W0__seed9104",
+   "loro_prediction": "inputs/figure6/predictions/L_F2_south_west__r50_upp_imagenet_W0__seed9104.npz",
+   "random_prediction": "inputs/figure6/predictions/random_s9104__r50_upp_imagenet_W0__seed9104.npz",
+   "loro_tile_iou": 8.37272113436867,
+   "random_tile_iou": 18.425324675324674,
+   "loro_tile_iou_printed": "8.37",
+   "random_tile_iou_printed": "18.43",
+   "random_minus_loro_pp": 10.052603540956005,
+   "n_train_tiles_random_split": 482,
+   "n_train_tiles_same_region_in_random_split": 168,
+   "zoom": null
+  },
+  {
+   "row": "rock",
+   "row_label": "Rock",
+   "iou_class": "rock",
+   "tile": "tile_r00130_c00072",
+   "region": "South-East",
+   "random_splits_with_tile_in_test": [
+    "random_s9109"
+   ],
+   "split_k": "random_s9109",
+   "seed": 9109,
+   "loro_run": "L_F3_south_east__r50_upp_imagenet_W0__seed9109",
+   "random_run": "random_s9109__r50_upp_imagenet_W0__seed9109",
+   "loro_prediction": "inputs/figure6/predictions/L_F3_south_east__r50_upp_imagenet_W0__seed9109.npz",
+   "random_prediction": "inputs/figure6/predictions/random_s9109__r50_upp_imagenet_W0__seed9109.npz",
+   "loro_tile_iou": 24.226006191950464,
+   "random_tile_iou": 41.983695652173914,
+   "loro_tile_iou_printed": "24.23",
+   "random_tile_iou_printed": "41.98",
+   "random_minus_loro_pp": 17.75768946022345,
+   "n_train_tiles_random_split": 482,
+   "n_train_tiles_same_region_in_random_split": 207,
+   "zoom": {
+    "window_px": "128x128",
+    "window_m": "1280x1280",
+    "row_offset": 128,
+    "col_offset": 32,
+    "gt_rock_px_in_window": 371
+   }
+  },
+  {
+   "row": "sand_taean",
+   "row_label": "Sand, West (Taean)",
+   "iou_class": "sand",
+   "tile": "tile_r00056_c00001",
+   "region": "West (Taean)",
+   "random_splits_with_tile_in_test": [
+    "random_s9102",
+    "random_s9109"
+   ],
+   "split_k": "random_s9102",
+   "seed": 9102,
+   "loro_run": "L_F1_west_taean__r50_upp_imagenet_W0__seed9102",
+   "random_run": "random_s9102__r50_upp_imagenet_W0__seed9102",
+   "loro_prediction": "inputs/figure6/predictions/L_F1_west_taean__r50_upp_imagenet_W0__seed9102.npz",
+   "random_prediction": "inputs/figure6/predictions/random_s9102__r50_upp_imagenet_W0__seed9102.npz",
+   "loro_tile_iou": 2.2173595915390227,
+   "random_tile_iou": 88.72020242375815,
+   "loro_tile_iou_printed": "2.22",
+   "random_tile_iou_printed": "88.72",
+   "random_minus_loro_pp": 86.50284283221913,
+   "n_train_tiles_random_split": 482,
+   "n_train_tiles_same_region_in_random_split": 23,
+   "zoom": null
+  }
+ ]
+}
