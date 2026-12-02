@@ -1,0 +1,6 @@
+{
+ "2017_goheung_goheung_035": {"dlat_min": -1.5, "dlon_min": 3.0, "why": "position shift of the sheet, confirmed by matching the map against the Sentinel-2 image"},
+ "2019_NH_044": {"dlat_min": -1.5, "dlon_min": 0.0, "why": "position shift of the sheet, confirmed by matching the map against the Sentinel-2 image"},
+ "2019_NH_058": {"dlat_min": -1.5, "dlon_min": 0.0, "why": "position shift of the sheet, confirmed by matching the map against the Sentinel-2 image"},
+ "2019_NH_020": {"dlat_min": 0.0, "dlon_min": -0.5, "why": "position shift of the sheet (about 76 px of the image grid), confirmed by matching the map against the Sentinel-2 image (forest and coastline correlation) and by the shared edges with its neighbours of the same year"}
+}

@@ -1,0 +1,26 @@
+{
+ "omnicloudmask": "1.8.0",
+ "torch": "2.14.1+cpu",
+ "model_version": 4.0,
+ "model_index_rows": [
+  {
+   "file_name": "PM_model_OCM_7.97_R_G_NIR_3_smp_regnety_004.pycls_in1k_PT_state.safetensors",
+   "timm_model_name": "tu-regnety_004",
+   "google_drive_id": "1RXo8-hzq_6VDMXRgBDn7sSk4okR4_QHX",
+   "version": "4",
+   "model_library": "smp"
+  },
+  {
+   "file_name": "PM_model_OCM_7.97_R_G_NIR_3_smp_edgenext_small.usi_in1k_PT_state.safetensors",
+   "timm_model_name": "tu-edgenext_small",
+   "google_drive_id": "1MncDYSFIKbUfGlbnfw2YaVbUp5K5bNr3",
+   "version": "4",
+   "model_library": "smp"
+  }
+ ],
+ "weight_files": {
+  "PM_model_OCM_7.97_R_G_NIR_3_smp_edgenext_small.usi_in1k_PT_state.safetensors": "d5fe67ad00f6fdb73eb8382ad925849e97fb82cedb46225344afff1a734a9c1d",
+  "PM_model_OCM_7.97_R_G_NIR_3_smp_regnety_004.pycls_in1k_PT_state.safetensors": "7f6e4202e17ee73efa4aba7abb5c34f4f90a9f7eb42480820714994dff2db660"
+ },
+ "call": "predict_from_array(arr(3,H,W) float32 [B04,B03,B8A] L2A DN, inference_device='cpu', batch_size=1); patch_size 1000 and overlap 300 are the package defaults (the package reduces the patch to the window size for small windows)"
+}

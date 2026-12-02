@@ -1,0 +1,29 @@
+{
+ "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+ "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "torch": "2.2.0+cu121",
+ "torch_cuda": "12.1",
+ "cudnn": 8902,
+ "cuda_available": true,
+ "gpus": [
+  "NVIDIA H200 NVL",
+  "NVIDIA H200 NVL"
+ ],
+ "numpy": "1.26.4",
+ "rasterio": "1.5.0",
+ "sklearn": "1.8.0",
+ "scipy": "1.17.1",
+ "PIL": "12.0.0",
+ "fitz": "not installed (No module named 'fitz')",
+ "nvidia_smi": [
+  "NVIDIA H200 NVL, 143771 MiB, 570.211.01",
+  "NVIDIA H200 NVL, 143771 MiB, 570.211.01"
+ ],
+ "os_release": [
+  "NAME=\"Ubuntu\"",
+  "VERSION=\"24.04.3 LTS (Noble Numbat)\""
+ ],
+ "kernel": "6.8.0-110-generic"
+}
