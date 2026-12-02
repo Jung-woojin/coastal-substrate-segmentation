@@ -1,0 +1,89 @@
+{
+ "raw_codes": {
+  "1": {
+   "name": "sand",
+   "legend_ko": "모래",
+   "target5": 1,
+   "pixels": 326525
+  },
+  "2": {
+   "name": "gravel",
+   "legend_ko": "자갈",
+   "target5": 2,
+   "pixels": 217040
+  },
+  "3": {
+   "name": "mud",
+   "legend_ko": "뻘",
+   "target5": 3,
+   "pixels": 754175
+  },
+  "4": {
+   "name": "rock",
+   "legend_ko": "암반",
+   "target5": 4,
+   "pixels": 400970
+  },
+  "5": {
+   "name": "river",
+   "legend_ko": "하천",
+   "target5": 0,
+   "pixels": 211619
+  },
+  "6": {
+   "name": "road",
+   "legend_ko": "도로",
+   "target5": 0,
+   "pixels": 2142795
+  },
+  "7": {
+   "name": "tetrapod",
+   "legend_ko": "TTP",
+   "target5": 0,
+   "pixels": 21427
+  },
+  "8": {
+   "name": "bare_soil",
+   "legend_ko": "나지",
+   "target5": 0,
+   "pixels": 473520
+  },
+  "9": {
+   "name": "building",
+   "legend_ko": "건물",
+   "target5": 0,
+   "pixels": 596725
+  },
+  "10": {
+   "name": "farmland",
+   "legend_ko": "경작지",
+   "target5": 0,
+   "pixels": 2703054
+  },
+  "11": {
+   "name": "forest",
+   "legend_ko": "산림",
+   "target5": 0,
+   "pixels": 8921201
+  },
+  "254": {
+   "name": "water",
+   "target5": 0,
+   "pixels": 22009242
+  },
+  "255": {
+   "name": "ignore",
+   "target5": 255,
+   "pixels": 10504779
+  }
+ },
+ "target5": {
+  "0": "background",
+  "1": "sand",
+  "2": "gravel",
+  "3": "mud",
+  "4": "rock",
+  "255": "ignore"
+ },
+ "note": "Raw legend codes of labels_raw: 1-11 are the KHOA map legend; 254 = water on the image tile (NDWI >= 0), not a legend class; 255 = unlabelled or invalid. labels_target5 maps 1-4 to the four substrates, 5-11 and 254 to background (0) and 255 to ignore."
+}

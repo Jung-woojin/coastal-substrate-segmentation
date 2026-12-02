@@ -1,0 +1,31 @@
+{
+ "bands": [
+  "B04",
+  "B03",
+  "B02",
+  "B08",
+  "B05",
+  "B06",
+  "B07",
+  "B11",
+  "B12"
+ ],
+ "red_index": 0,
+ "green_index": 1,
+ "blue_index": 2,
+ "nir_index": 3,
+ "note": "Nine-band Sentinel-2 Level-2A stack, 0-based band indices. B05, B06, B07, B11 and B12 were resampled from 20 m to 10 m by bilinear interpolation.",
+ "reflectance": "reflectance = DN / 10000",
+ "ndwi": "(B03 - B08) / (B03 + B08) on raw DN (indices 1 and 3)",
+ "ndvi": "(B08 - B04) / (B08 + B04) on raw DN (indices 3 and 0)",
+ "raster": {
+  "count": 9,
+  "dtype": "uint16",
+  "nodata": 0,
+  "crs": "EPSG:32652",
+  "width": 256,
+  "height": 256,
+  "pixel_size_m": 10
+ },
+ "nodata_rule": "A pixel is nodata when all nine bands are 0."
+}
